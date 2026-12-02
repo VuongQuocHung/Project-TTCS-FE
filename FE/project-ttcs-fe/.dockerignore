@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.idea
+.vscode
+Dockerfile
+.dockerignore
+*.log
+*.pdf
+*.docx
+
+# Không đưa file env (có thể chứa key) vào image
+.env
+.env.*
